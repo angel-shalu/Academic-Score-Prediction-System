@@ -1,0 +1,8 @@
+Flask>=2.3.3
+gunicorn
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+SQLAlchemy
